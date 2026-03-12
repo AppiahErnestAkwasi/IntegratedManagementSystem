@@ -1,0 +1,20 @@
+E:\vb.net projects\Individual Assignment\Individual Assignment\bin\Debug\net10.0-windows\Individual Assignment.exe
+E:\vb.net projects\Individual Assignment\Individual Assignment\bin\Debug\net10.0-windows\Individual Assignment.deps.json
+E:\vb.net projects\Individual Assignment\Individual Assignment\bin\Debug\net10.0-windows\Individual Assignment.runtimeconfig.json
+E:\vb.net projects\Individual Assignment\Individual Assignment\bin\Debug\net10.0-windows\Individual Assignment.dll
+E:\vb.net projects\Individual Assignment\Individual Assignment\bin\Debug\net10.0-windows\Individual Assignment.pdb
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual_Assignment.Form1.resources
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.vbproj.GenerateResource.cache
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.GeneratedMSBuildEditorConfig.editorconfig
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.AssemblyInfoInputs.cache
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.AssemblyInfo.vb
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.vbproj.CoreCompileInputs.cache
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.dll
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\refint\Individual Assignment.dll
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.pdb
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual Assignment.genruntimeconfig.cache
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\ref\Individual Assignment.dll
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual_Assignment.DashBoard.resources
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual_Assignment.Resources.resources
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual_Assignment.HOSPITAL_BILLING_MACHINE.resources
+E:\vb.net projects\Individual Assignment\Individual Assignment\obj\Debug\net10.0-windows\Individual_Assignment.StudentLoan.resources
